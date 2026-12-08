@@ -4,8 +4,8 @@ import QRCode from 'react-qr-code';
 import { useState, useEffect } from 'react';
 
 export default function OrdersPage() {
-  const [orders, setOrders] = useState([]);
-  const [customers, setCustomers] = useState([]);
+  const [orders, setOrders] = useState<any[]>([]);
+  const [customers, setCustomers] = useState<any[]>([]);
   
   const [form, setForm] = useState({
     customer_id: '',
@@ -17,12 +17,12 @@ export default function OrdersPage() {
     assigned_tailor: '',
     image_url: ''
   });
-    const [measurements, setMeasurements] = useState([]);
+    const [measurements, setMeasurements] = useState<any[]>([]);
     const [selectedCustomer, setSelectedCustomer] = useState<any>(null);
-    const [productsList, setProductsList] = useState([]);
+    const [productsList, setProductsList] = useState<any[]>([]);
     const [editingId, setEditingId] = useState<number | null>(null);
     const [searchQuery, setSearchQuery] = useState('');
-    const [employees, setEmployees] = useState([]);
+    const [employees, setEmployees] = useState<any[]>([]);
   const fetchData = async () => {
     const ordersRes = await fetch('/api/orders');
     const ordersData = await ordersRes.json();

@@ -43,7 +43,7 @@ export default function Charts({ data7Days, dataCategories }: { data7Days: any[]
                 paddingAngle={5}
                 dataKey="total_sales"
                 nameKey="category"
-                label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
+                label={({ name, percent }: any) => `${name} ${(percent * 100).toFixed(0)}%`}
               >
                 {dataCategories.map((entry, index) => (
                   <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />

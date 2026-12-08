@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function HistoryPage() {
-  const [logs, setLogs] = useState([]);
+  const [logs, setLogs] = useState<any[]>([]);
 
   useEffect(() => {
     const fetchHistory = async () => {

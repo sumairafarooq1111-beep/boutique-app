@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function AssetsPage() {
-  const [assets, setAssets] = useState([]);
+  const [assets, setAssets] = useState<any[]>([]);
   const [form, setForm] = useState({
     name: '',
     category: '',

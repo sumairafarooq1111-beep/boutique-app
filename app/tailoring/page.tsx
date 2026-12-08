@@ -2,8 +2,8 @@
 import { useState, useEffect } from 'react';
 
 export default function TailoringPage() {
-  const [measurements, setMeasurements] = useState([]);
-  const [customers, setCustomers] = useState([]);
+  const [measurements, setMeasurements] = useState<any[]>([]);
+  const [customers, setCustomers] = useState<any[]>([]);
   
   const [form, setForm] = useState({
     customer_id: '',

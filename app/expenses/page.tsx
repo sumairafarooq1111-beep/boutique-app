@@ -3,7 +3,7 @@ import ExportButton from '../ExportButton';
 import { useState, useEffect } from 'react';
 
 export default function ExpensesPage() {
-  const [expenses, setExpenses] = useState([]);
+  const [expenses, setExpenses] = useState<any[]>([]);
   const [form, setForm] = useState({
     title: '',
     category: 'Fabric',

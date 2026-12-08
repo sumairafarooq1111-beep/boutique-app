@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function ProductsPage() {
-  const [products, setProducts] = useState([]);
+  const [products, setProducts] = useState<any[]>([]);
   
   const [form, setForm] = useState({
     name: '',

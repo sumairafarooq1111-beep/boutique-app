@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function EmployeesPage() {
-  const [employees, setEmployees] = useState([]);
+  const [employees, setEmployees] = useState<any[]>([]);
   const [form, setForm] = useState({
     name: '',
     role: 'Tailor',

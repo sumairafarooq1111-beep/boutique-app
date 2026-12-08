@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function SuppliersPage() {
-  const [suppliers, setSuppliers] = useState([]);
+  const [suppliers, setSuppliers] = useState<any[]>([]);
   const [editingId, setEditingId] = useState<number | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   

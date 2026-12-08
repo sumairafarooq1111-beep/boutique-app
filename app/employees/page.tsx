@@ -7,7 +7,7 @@ export default function EmployeesPage() {
     name: '',
     role: 'Tailor',
     phone: '',
-    joining_date: new Date().toISOString().split('T')[0]
+    joining_date: ''
   });
 
   const fetchEmployees = async () => {

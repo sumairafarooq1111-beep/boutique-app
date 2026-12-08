@@ -8,7 +8,7 @@ export default function ExpensesPage() {
     title: '',
     category: 'Fabric',
     amount: '',
-    expense_date: new Date().toISOString().split('T')[0],
+    expense_date: '',
     notes: ''
   });
     const [editingId, setEditingId] = useState<number | null>(null);
